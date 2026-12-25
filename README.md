@@ -64,7 +64,7 @@ Mean over TUM fr1_xyz and fr1_desk.
 | Lensless (FlatNet) | SuperPoint+LG | 93.1 | **1.71** | 23.3 | 0.228 |
 | Lensless (FlatNet) | SuperPoint-FT+LG | **95.0** | 1.73 | **22.1** | **0.170** |
 
-## Credits
+## References:
 
 - FlatNet model, training code and PhlatCam PSF: [siddiquesalman/flatnet](https://github.com/siddiquesalman/flatnet)
   (branch `flatnet-gen`). S. S. Khan et al., "FlatNet: Towards Photorealistic Scene Reconstruction from

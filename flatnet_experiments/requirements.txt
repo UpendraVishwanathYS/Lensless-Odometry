@@ -1,0 +1,12 @@
+# Install torch + torchvision first, for your CUDA version (see README)
+numpy<2
+scipy
+scikit-image
+matplotlib
+opencv-contrib-python
+tqdm
+tensorboard
+torchsummary
+sacred
+setuptools<70   # sacred imports pkg_resources
+ipykernel

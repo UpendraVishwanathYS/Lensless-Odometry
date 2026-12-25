@@ -1,0 +1,3 @@
+# Same venv as flatnet_experiments (torch, torchvision, numpy, scipy, opencv, scikit-image, matplotlib), plus:
+lightglue @ git+https://github.com/cvg/LightGlue.git   # SuperPoint + LightGlue front-end (pure PyTorch)
+kornia

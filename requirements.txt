@@ -1,0 +1,15 @@
+# Everything for all four folders. Install torch + torchvision first, for your CUDA version (see README).
+numpy<2
+scipy
+scikit-image
+matplotlib
+opencv-contrib-python
+pillow
+tqdm
+tensorboard
+torchsummary
+sacred
+setuptools<70   # sacred imports pkg_resources
+kornia
+lightglue @ git+https://github.com/cvg/LightGlue.git
+pymupdf         # presentation/make_video.py only

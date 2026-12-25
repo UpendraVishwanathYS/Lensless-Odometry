@@ -1,0 +1,3 @@
+# Same venv as flatnet_experiments and tum_lensless_slam, plus:
+kornia
+lightglue @ git+https://github.com/cvg/LightGlue.git

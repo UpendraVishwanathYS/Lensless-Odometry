@@ -3,6 +3,11 @@
 Monocular visual odometry on simulated lensless (PhlatCam) images of TUM RGB-D sequences, reconstructed
 with FlatNet, using SuperPoint fine-tuned for lensless reconstructions.
 
+![Pipeline](assets/pipeline.png)
+
+SuperPoint is distilled from conventional images (teacher) to FlatNet reconstructions (student);
+FlatNet and LightGlue stay frozen.
+
 ## Setup
 
 ```bash
@@ -40,6 +45,12 @@ bash run_results.sh          # odometry, tables, GIFs, slides
 ```
 
 ## Results
+
+Original | lensless measurement | FlatNet reconstruction | estimated trajectories (grey: ground truth).
+
+![fr1_xyz](assets/fr1_xyz.gif)
+
+![fr1_desk](assets/fr1_desk.gif)
 
 Mean over TUM fr1_xyz and fr1_desk.
 
